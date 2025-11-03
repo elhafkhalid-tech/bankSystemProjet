@@ -1,0 +1,80 @@
+﻿  24.25.26.27.LoginAndPermissionBankSystem.cpp
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsString.h(29,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsString.h(33,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsString.h(42,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsString.h(131,29): warning C4244: '=': conversion from 'wint_t' to 'char', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsString.h(270,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsString.h(293,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsString.h(322,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsString.h(351,20): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsString.h(435,19): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsString.h(439,26): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsUser.h(22,42): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsDate.h(18,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsDate.h(50,14): warning C4244: '=': conversion from 'double' to 'short', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsDate.h(51,16): warning C4244: '=': conversion from 'double' to 'short', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsDate.h(52,15): warning C4244: '=': conversion from 'double' to 'short', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsBankClient.h(21,8): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsBankClient.h(293,16): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsBankClient.h(304,16): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsDeleteClient.h(12,11): warning C4129: '-': unrecognized character escape sequence
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsDeleteClient.h(20,11): warning C4129: '-': unrecognized character escape sequence
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsUpdateClient.h(12,11): warning C4129: '-': unrecognized character escape sequence
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsFindClient.h(32,11): warning C4129: 'E': unrecognized character escape sequence
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsUtil.h(3,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsUtil.h(88,20): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsBalanceScreen.h(42,51): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '24.25.26.27.LoginAndPermissionBankSystem.cpp')
+  
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsBankClient.h(261,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsBankClient.h(308,1): warning C4715: 'clsBankClient::WhithDraw': not all control paths return a value
+C:\Users\HP\Desktop\Programing Advice\BankSyst\24.25.26.27.LoginAndPermissionBankSystem\clsUser.h(253,1): warning C4715: 'clsUser::Save': not all control paths return a value
+  24.25.26.27.LoginAndPermissionBankSystem.vcxproj -> C:\Users\HP\Desktop\Programing Advice\BankSyst\x64\Debug\24.25.26.27.LoginAndPermissionBankSystem.exe
